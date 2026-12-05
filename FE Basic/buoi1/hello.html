@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Đăng Ký</title>
+    <style>
+      th, td, table {
+        border: 1px solid black;
+        border-collapse: collapse;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="">
+      <fieldset>
+        <legend>ĐĂNG KÝ TÀI KHOẢN</legend>
+        <div>
+          <input type="text" name="fullname" autocomplete="off" placeholder="Nhập họ tên" />
+        </div>
+        <div>
+          <input type="email" name="email" autocomplete="off" placeholder="Nhập email" />
+        </div>
+        <div>
+          <input type="text" name="username" autocomplete="off" placeholder="Nhập username" />
+        </div>
+        <div>
+          <input type="password" name="password" autocomplete="off" placeholder="Nhập mật khẩu" />
+        </div>
+        <div>
+          <select name="gender">
+            <option value="male">Nam</option>
+            <option value="female">Nữ</option>
+            <option value="other">Khác</option>
+          </select>
+        </div>
+        <div>
+          <input type="radio" name="married" value="single"/>Độc thân
+          <input type="radio" name="married" value="married"/>Đã kết hôn
+        </div>
+        <div>
+          <input type="checkbox" name="sothich" />Game
+          <input type="checkbox" name="sothich" />Thể thao
+          <input type="checkbox" name="sothich" />Khác
+        </div>
+
+        <input type="reset" value="Reset form" />
+        <button onclick="show()">Đăng Ký</button>
+      </fieldset>
+    </form>
+
+
+    <img src="/images/anh2.jpg" alt="" style="width: 200px" />
+
+    <h1 style="background-color: orange;">Xin chào</h1>
+    <h1 style="background-image: url('/images/anh2.jpg'); width: 300px; color: red">Xin chào</h1>
+
+    <table>
+      <tr>
+        <th>STT</th>
+        <th>Name</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Nguyễn Văn A</td>
+        <td>25</td>
+      </tr>
+    </table>
+  </body>
+
+  <script>
+    function show() {
+      alert("Đăng ký thành công");
+    }
+  </script>
+</html>
